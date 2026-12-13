@@ -87,7 +87,7 @@ export default function App() {
     });
     const data = await res.json();
     if (data.success) {
-      showAlert('success', 'New asset added to GearVault catalog.');
+      showAlert('success', 'New asset added to Borrowatory catalog.');
       setAddForm({ item_code: '', name: '', category: 'Laboratory', total_quantity: 1 });
       setDrawer(null);
       fetchAllData();
@@ -166,11 +166,11 @@ export default function App() {
 
           <div className="relative z-10 flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-blue-600 text-white font-black text-base flex items-center justify-center shadow-lg shadow-blue-600/30">
-              GV
+              BT
             </div>
             <div>
               <span className="font-bold text-lg tracking-tight block leading-none">
-                GearVault
+                Borrowatory
               </span>
               <span className="text-[11px] text-blue-400 font-medium">
                 IT Department Asset Control
@@ -323,10 +323,10 @@ export default function App() {
           <div className="flex items-center gap-8">
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 rounded-lg bg-blue-600 text-white font-black text-xs flex items-center justify-center shadow-md shadow-blue-600/30">
-                GV
+                BT
               </div>
               <span className="font-extrabold text-base tracking-tight text-white">
-                GearVault
+                Borrowatory
               </span>
             </div>
 
@@ -819,7 +819,7 @@ export default function App() {
               <div className="flex items-center justify-between pb-4 border-b border-slate-100">
                 <div>
                   <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
-                    GearVault Action
+                    Borrowatory Action
                   </span>
                   <h2 className="text-lg font-extrabold text-slate-950">
                     {drawer === 'add' && 'Add New Equipment'}
